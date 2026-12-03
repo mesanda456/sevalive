@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+.senior-mode {
+  font-size: 1.16rem;
+  line-height: 1.65;
+}
+
+.senior-mode button,
+.senior-mode input,
+.senior-mode textarea {
+  font-size: 1.05rem;
+}
